@@ -1,0 +1,34 @@
+{
+  "LH_EJECTOR_CYLINDER": {
+    "description": "Left Hand Ejector Cylinder Assembly",
+    "inputs": {
+      "X2A": "LH Ejector Cylinder Up RS (Reed Switch)",
+      "X2B": "LH Ejector Cylinder Down RS (Reed Switch)",
+      "X36": "LH Ejector Up Input Command",
+      "X37": "LH EJECTOR DOWN INPUT"
+    },
+    "outputs": {
+      "Y46": "LH Ejector Lock Solenoid",
+      "Y47": "LH Ejector Reset Solenoid",
+      "Y48": "LH EJECTOR UP OUTPUT",
+      "Y49": "LH EJECTOR DOWN OUTPUT (Relay R10)"
+    },
+    "verified_cad_pages": [59, 61, 62]
+  },
+  "RH_EJECTOR_CYLINDER": {
+    "description": "Right Hand Ejector Cylinder Assembly",
+    "inputs": {
+      "X2C": "RH Ejector Cylinder Up RS (Reed Switch)",
+      "X2D": "RH Ejector Cylinder Down RS (Reed Switch)",
+      "X3C": "RH EJECTOR UP INPUT",
+      "X3D": "RH EJECTOR DOWN INPUT"
+    },
+    "outputs": {
+      "Y57": "RH Ejector Reset Solenoid",
+      "Y58": "RH EJECTOR DOWN OUTPUT",
+      "Y59": "RH EJECTOR UP OUTPUT (Relay R26)",
+      "Y5A": "RH EJECTOR DOWN OUTPUT (Relay R29)"
+    },
+    "verified_cad_pages": [59]
+  }
+}

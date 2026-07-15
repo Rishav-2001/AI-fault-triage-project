@@ -1,0 +1,16 @@
+# Ignore vector databases
+vectors/
+
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+.env
+miniconda3/
+venv/
+env/
+
+# Ignore Mac/Windows system files
+.DS_Store
+Thumbs.db
+
+data/
